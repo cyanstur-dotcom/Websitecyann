@@ -18,7 +18,7 @@ body {
 
 .hero-header {
   padding: 15px 2px;
-  border-bottom: 2px solid #a00bc5;
+  border-bottom: 2px solid #8e06b0;
 }
 
 .hero-content {
@@ -32,8 +32,8 @@ body {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  border: 2px solid #a00bc5;
-  box-shadow: 0 0 10px rgba(255,79,216,0.4);
+  border: 2px solid #8e06b0;
+  box-shadow: 0 0 10px #8e06b0;
   object-fit: cover;
 }
 
@@ -41,10 +41,13 @@ body {
   font-size: 20px;
   font-weight: 700;
   line-height: 1.2;
-  color: #e600ff;
+  color: #8e06b0;
   margin: 0;
 }
 
+.hero-text span {
+  color: #8e06b0; 
+}
 
 .hero-text p {
   font-family: 'Poppins', sans-serif;
@@ -125,7 +128,7 @@ body {
   color: #ffffff;
   font-weight: bold;
   padding: 8px 16px;
-  border: 2px solid #b505c5b7; 
+  border: 2px solid #8e06b0; 
   border-radius: 8px;
   font-size: 14px;
   text-transform: uppercase;
@@ -150,7 +153,7 @@ body {
 
 .topup-card {
   background: rgba(55, 2, 61, 0.25); 
-  border: 1.5px solid #b505c5b7; 
+  border: 1.5px solid #8e06b0; 
   border-radius: 15px;
   transition: 0.3s ease;
   overflow: hidden;
@@ -159,7 +162,7 @@ body {
 
 .topup-card:hover {
   transform: translateY(-3px);
-  border-color: #b505c5b7;
+  border-color: #8e06b0;
 }
 .card-link {
   display: block;
@@ -179,7 +182,7 @@ body {
   border-radius: 20px;
   background-color: rgba(255,255,255,0.05);
   backdrop-filter: blur(10px);
-  border: 1px solid #b505c5b7;
+  border: 1px solid #8e06b0;
   animation: floatBanner 4s ease-in-out infinite;
 }
 
@@ -189,28 +192,28 @@ body {
 }
 
 .hero-icon svg {
-  filter: drop-shadow(0 0 6px #ff00f7);
+  filter: drop-shadow(0 0 6px #8e06b0);
   animation: glowPulse 3s ease-in-out infinite;
 }
 
 @keyframes glowPulse {
-  0% { filter: drop-shadow(0 0 4px #ff00f7); }
-  50% { filter: drop-shadow(0 0 12px #ff00f7); }
-  100% { filter: drop-shadow(0 0 4px #ff00f7); }
+  0% { filter: drop-shadow(0 0 4px #8e06b0); }
+  50% { filter: drop-shadow(0 0 12px #8e06b0); }
+  100% { filter: drop-shadow(0 0 4px #8e06b0); }
 }
 
 .premium-text {
   font-family: 'Montserrat', sans-serif;
   font-size: 13px;
   font-weight: 600;
-  color: #e600ff;
-  text-shadow: 0 0 6px rgba(255,79,216,0.5);
+  color: #8e06b0;
+  text-shadow: 0 0 6px #8e06b0;
   animation: glowText 3s ease-in-out infinite;
 }
 
 @keyframes glowText {
-  0%, 100% { opacity: 1; text-shadow: 0 0 6px rgba(255,79,216,0.5); }
-  50% { opacity: 0.8; text-shadow: 0 0 12px rgba(255,79,216,0.8); }
+  0%, 100% { opacity: 1; text-shadow: 0 0 6px #8e06b0; }
+  50% { opacity: 0.8; text-shadow: 0 0 12px #8e06b0; }
 }
 .card-link h3 {
   margin: 0;
@@ -269,7 +272,7 @@ body {
 }
 
 .promo-text span {
-  color: #e600ff; 
+  color: #8e06b0; 
 }
 
 .desc {
@@ -279,7 +282,7 @@ body {
 }
 
 .price {
-  color: #aa00ff;
+  color: #8e06b0;
   font-weight: bold;
   margin-top: 6px;
   font-size: 16px;
@@ -290,7 +293,7 @@ body {
   padding: 20px;
   text-align: center;
   margin-top: 30px;
-  border-top: 2px solid #a10ed2;
+  border-top: 2px solid #8e06b0;
 }
 
 .copyright {
@@ -314,7 +317,7 @@ body {
   margin: 8px;
   padding: 10px 20px;
   border-radius: 8px;
-  background: #a505cd;
+  background: #8e06b0;
   color: black;
   font-weight: bold;
   transition: 0.2s ease;
@@ -322,7 +325,7 @@ body {
 }
 
 .contact-btn:hover {
-  background: #cc00ff;
+  background: #8e06b0;
 }
 
 .contact-btn svg {
@@ -354,116 +357,81 @@ body {
     grid-template-columns: 1fr;
   }
 }
-.bottom-nav {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  background: rgba(17, 17, 17, 0.85);
-  backdrop-filter: blur(10px);
-  border-top: 1px solid #333;
-  padding: 15px 0;
-  z-index: 1000;
+.bottom-nav{
+    position:fixed;
+    left:50%;
+    bottom: 10px;
+    transform:translateX(-50%);
+
+    width:calc(100% - 24px);
+    max-width:460px;
+    height:78px;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    background:rgba(255,255,255,.02);
+    backdrop-filter:blur(30px);
+    -webkit-backdrop-filter:blur(30px);
+
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:20px;
+
+    box-shadow:
+        0 0 30px rgba(0,255,255,.12),
+        inset 0 1px 1px rgba(255,255,255,.2);
+
+    overflow:hidden;
+    z-index:9999;
 }
 
-.nav-item {
-  position: relative; 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: #aaa;
-  font-size: 12px;
-  text-decoration: none;
-  transition: all 0.3s ease;
+.nav-item{
+    width:70px;
+    height:58px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+    color:rgba(255,255,255,.75);
+
+    border-radius:10px;
+
+    font-size:12px;
+    font-weight:500;
+
+    transition:all .4s ease;
 }
 
-.nav-item svg {
-  width: 22px;
-  height: 22px;
-  margin-bottom: 4px;
-  fill: #aaa;
-  transition: all 0.3s ease;
-}
-.nav-item:hover {
-  color: #fff;
-  transform: scale(1.1);
+.nav-item svg{
+    width:22px;
+    height:22px;
+    fill:currentColor;
 }
 
-.nav-item:hover svg {
-  fill: #fff;
+.nav-item.active{
+    color:#8e06b0;
+
+   background:rgba(255,255,255,.02);
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+        0 0 20px rgba(255,255,255,.08),
+        inset 0 1px 1px rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    transform:translateY(-2px);
 }
 
-.nav-item:active {
-  transform: scale(0.9);
-  opacity: 0.8;
-}
-.nav-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: #aaa;
-  font-size: 12px;
-  text-decoration: none;
-  transition: color 0.3s ease, transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-
-.nav-item svg {
-  width: 22px;
-  height: 22px;
-  margin-bottom: 4px;
-  fill: #aaa;
-  transition: fill 0.3s ease, transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-
-
-.nav-item.active::before {
-  content: "";
-  position: absolute;
-  top: -12px; 
-  left: 50%;
-  transform: translateX(-50%);
-  width: 24px;
-  height: 3px;
-  border-radius: 2px;
-  background: #ea00ff;
-  box-shadow: 0 0 6px #ea00ff;
-  opacity: 0;
-  animation: fadeSlide 0.4s ease forwards;
-}
-@keyframes fadeSlide {
-  from {
-    opacity: 0;
-    transform: translateX(-50%) translateY(5px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
-  }
-}
-
-.nav-item.active,
-.nav-item.active svg {
-  color: #ea00ff;
-  fill: #ea00ff;
-}
-
-.nav-item:hover {
-  color: #fff;
-  transform: scale(1.05); 
-}
-
-.nav-item:hover svg {
-  fill: #fff;
-  transform: translateY(-2px); 
-}
-
-.nav-item:active {
-  transform: scale(0.95);
-  opacity: 0.9;
+.nav-item.active svg{
+    transform:scale(1.08);
+    filter:drop-shadow(0 0 8px rgba(255,255,255,.5));
 }
 </style>
 </head>
@@ -471,7 +439,7 @@ body {
 <body>
 <div class="premium-banner">
   <div class="hero-icon">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="#ff00f7" viewBox="0 0 24 24" width="28" height="28">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="#8e06b0" viewBox="0 0 24 24" width="28" height="28">
       <path d="M13 2L3 14h9l-1 8 10-12h-9z"/>
     </svg>
   </div>
@@ -479,125 +447,64 @@ body {
 </div>
 <header class="hero-header">
   <div class="hero-content">
-    <img src="admin1.jpeg" alt="Logo CyanX" class="hero-logo">
+    <img src="image/admin1.jpeg" alt="Logo CyanX" class="hero-logo">
     <div class="hero-text">
-      <h1>Cyan Store Number One</h1>
+      <h1>Zenoxva.corn</h1>
       <p>Pusat Stok Pelajar dan Topup Terpercaya</p>
     </div>
   </div>
 </header>
 
 <div class="promo-text">
-  TOP UP FREE FIRE MAX | <span class="promo-highlight">MEMBERSHIP FF</span><br>
+  TOP UP GAME | <span class="promo-highlight">PROMO TERBATAS</span><br>
 </div>
 
 <div class="topup-container">
   <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 5 Diamond</h3>
-      <p class="price">Rp 1.000</p>
+    <a href="topupff.html" class="card-link">
+      <h3>Free Fire Max</h3>
     </a>
   </div>
 
   <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 10 Diamond</h3>
-      <p class="price">Rp 2.000</p>
+    <a href="topupml.html" class="card-link">
+      <h3>Mobile Legends</h3>
     </a>
   </div>
 
   <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 20 Diamond</h3>
-      <p class="price">Rp 4.000</p>
+    <a href="topuproblk.html" class="card-link">
+      <h3>Roblox Via Log</h3>
     </a>
   </div>
 
   <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 50 Diamond</h3>
-      <p class="price">Rp 7.500</p>
+    <a href="topupfifam.html" class="card-link">
+      <h3>Super Sus</h3>
     </a>
   </div>
-
-  <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 70 Diamond</h3>
-      <p class="price">Rp 10.000</p>
-    </a>
-  </div>
-
-  <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 140 Diamond</h3>
-      <p class="price">Rp 20.000</p>
-    </a>
-  </div>
-
-  <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 355 Diamond</h3>
-      <p class="price">Rp 48.000</p>
-    </a>
-  </div>
-
-  <div class="topup-card">
-    <a href="chat-admin.html" class="card-link">
-      <h3>💎 720 Diamond</h3>
-      <p class="price">Rp 99.900</p>
-    </a>
-  </div>
-  <a href="chat-admin.html" class="membership">
-  <div class="topup-card membership">
-  <h3>
-    <img src="membership-weekly.png" alt="Weekly Membership Logo">
-    MINGGUAN
-  </h3>
-  <div class=".topup-card p"></div>
-  <p>Rp 30.000</p>
-</div>
-<a href="chat-admin.html" class="membership">
-<div class="topup-card membership">
-  <h3>
-    <img src="membership-weekly.png" alt="Weekly Lite Logo">
-   MINGGU LITE
-  </h3>
-  <p>Rp 15.000</p>
-</div>
-<a href="chat-admin.html" class="membership">
-<div class="topup-card membership">
-  <h3>
-    <img src="membership-monthly.png" alt="Monthly Membership Logo">
-    BULANAN
-  </h3>
-  <p>Rp 83.000</p>
-</div>
-<a href="chat-admin.html" class="membership">
-  <div class="topup-card membership">
-  <h3>
-    <img src="membership-monthly.png" alt="Monthly Membership Logo">
-    BULANAN 2X
-  </h3>
-  <p>Rp 166.000</p>
   </div>
 </div>
 
 <div class="promo-text" style="margin-top:30px; margin-bottom:20px;">
-  STOK CYAN | <span class="promo-highlight">NUMBER ONE</span><br>
+  STOK ZENOXVA | <span class="promo-highlight">NUMBER ONE</span><br>
 </div>
 
 <div class="produk-container">
-  <a href="produk1.html" class="produk-card">
-    <img src="StokSultan4.jpeg" alt="Akun FF Sultan">
+<a class="produk-card sold">
+  <div class="img-wrapper">
+    <img src="image/StokSultan4.jpeg" alt="Akun FF N389">
+    <span class="sold-overlay">TERJUAL</span>
+  </div>
     <div class="produk-info">
       <h3>STOCK SULTAN</h3>
       <p class="desc">Free Fire 391</p>
-      <p class="price">Rp 350.000</p>
+      <p class="price">Rp 650.000</p>
     </div>
   </a>
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="StokSultan.jpeg" alt="Akun FF N389">
+    <img src="image/StokSultan.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
     <div class="produk-info">
@@ -609,7 +516,7 @@ body {
 
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="Stok.jpeg" alt="Akun FF N389">
+    <img src="image/Stok.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
   <div class="produk-info">
@@ -621,7 +528,7 @@ body {
 
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="Stok4.jpeg" alt="Akun FF N389">
+    <img src="image/Stok4.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
   <div class="produk-info">
@@ -633,7 +540,7 @@ body {
 
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="Stok5.jpeg" alt="Akun FF N389">
+    <img src="image/Stok5.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
   <div class="produk-info">
@@ -645,7 +552,7 @@ body {
 
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="Stok6.jpeg" alt="Akun FF N389">
+    <img src="image/Stok6.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
   <div class="produk-info">
@@ -657,7 +564,7 @@ body {
 
 <a class="produk-card sold">
   <div class="img-wrapper">
-    <img src="Stok7.jpeg" alt="Akun FF N389">
+    <img src="image/Stok7.jpeg" alt="Akun FF N389">
     <span class="sold-overlay">TERJUAL</span>
   </div>
   <div class="produk-info">
@@ -687,42 +594,46 @@ body {
    <p class="copyright">© 2026 Cyan Store Number One Brebes.</p>
 </div>
 </div>
+
 <footer class="bottom-nav">
-  <a href="index.html" class="nav-item active">
-     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
-     </svg>
-    <span>Beranda</span>
-  </a>
+    <a href="index.html" class="nav-item active">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        <span>Beranda</span>
+    </a>
 
-  <a href="testimoni.html" class="nav-item">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-      <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 
-               0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 
-               0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 
-               0c.55 0 1 .45 1 1s-.45 1-1 
-               1-1-.45-1-1 .45-1 1-1zm0 
-               14H7v-2h5v2zm5-4H7v-2h10v2zm0-4H7V7h10v2z"/>
-    </svg>
-    Testimoni
-  </a>
+    <a href="testimoni.html" class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm0 14H7v-2h5v2zm5-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+        </svg>
+        <span>Testimoni</span>
+    </a>
 
-  <a href="chat-admin.html" class="nav-item">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 
-           1.1.9 2 2 2h16c1.1 0 2-.9 
-           2-2V6c0-1.1-.9-2-2-2zm0 
-           4l-8 5-8-5V6l8 5 8-5v2z"/>
-</svg>
-    <span>Kontak</span>
-  </a>
+    <a href="chat-admin.html" class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+        <span>Kontak</span>
+    </a>
 
-  <a href="layanan.html" class="nav-item">
-    <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24">
-      <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-6h2zm0-8h-2V7h2z"/>
-    </svg>
-    <span>Layanan</span>
-  </a>
+    <a href="layanan.html" class="nav-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-6h2zm0-8h-2V7h2z"/>
+        </svg>
+        <span>Layanan</span>
+    </a>
 </footer>
+
+<script>
+const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+document.querySelectorAll('.nav-item').forEach(link => {
+    if (link.getAttribute('href') === currentPage) {
+        link.classList.add('active');
+    }
+});
+</script>
+
 </body>
 </html>
