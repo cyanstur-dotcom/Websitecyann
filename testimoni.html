@@ -8,11 +8,34 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-body {
-  margin: 0;
-  background: #000;
-  color: white;
-  font-family: 'Inter', sans-serif;
+body{
+  margin:0;
+  min-height:100vh;
+  color:#eeeaea;
+  font-family:'Poppins',sans-serif;
+  position:relative;
+  overflow-x:hidden;
+}
+
+#bg-video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:blur(12px);
+  transform:scale(1.1);
+  z-index:-2;
+  pointer-events:none;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  z-index:-1;
+  pointer-events:none;
 }
 
 .promo-text {
@@ -62,10 +85,10 @@ body {
     align-items:center;
 
     background:rgba(255,255,255,.02);
-    backdrop-filter:blur(30px);
-    -webkit-backdrop-filter:blur(30px);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
 
-    border:1px solid rgba(255,255,255,.12);
+    border:1px solid rgba(255, 255, 255, 0.038);
     border-radius:20px;
 
     box-shadow:
@@ -86,7 +109,7 @@ body {
     justify-content:center;
 
     text-decoration:none;
-    color:rgba(255,255,255,.75);
+    color:rgba(255, 255, 255, 0.103);
 
     border-radius:10px;
 
@@ -104,34 +127,20 @@ body {
 
 .nav-item.active{
     color:#8e06b0;
-
-   background:rgba(255,255,255,.02);
-    border:1px solid rgba(255,255,255,.15);
-
-    backdrop-filter:blur(20px);
-
-    box-shadow:
-        0 0 20px rgba(255,255,255,.08),
-        inset 0 1px 1px rgba(255,255,255,.15);
-
-    border-radius:18px;
-
-    transform:translateY(-2px);
 }
 
 .nav-item.active svg{
     transform:scale(1.08);
-    filter:drop-shadow(0 0 8px rgba(255,255,255,.5));
 }
     .footer {
-      background: rgba(0, 0, 0, 0.9);
+      background: rgba(0, 0, 0, 0);
       backdrop-filter: blur(10px);
       padding: 20px;
-      border-top: 1px solid #000000;
+      border-top: 1px solid #00000000;
     }
 .testimoni {
   text-align: center;
-  color: #000000;
+  color: #00000000;
   font-family: 'Open Sans', sans-serif;
 }
 
@@ -156,13 +165,13 @@ body {
       position: relative;
       width: 100%;
       aspect-ratio: 1 / 1;
-      background: rgb(0, 0, 0);
+      background: rgba(0, 0, 0, 0);
       border-radius: 10px;
       overflow: hidden;
       text-decoration: none;
-      color: #000000;
+      color: #00000000;
       transition: all 0.3s ease;
-      box-shadow: 0 0 6px rgb(0, 0, 0);
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -179,11 +188,11 @@ body {
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(0, 0, 0, 0.5);
+      background: rgba(0, 0, 0, 0);
       font-size: 13px;
       padding: 10px;
       margin: 0;
-      color: #000000;
+      color: #00000000;
     }
 
     .testimoni-card:hover {
@@ -193,7 +202,9 @@ body {
   </style>
 </head>
 <body>
-
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="image/animasi.mp4" type="video/mp4">
+</video>
 <div class="promo-text" style="margin-top:30px; margin-bottom:20px;">
   TESTIMONI | <span class="promo-highlight">PELANGGAN</span><br>
   <p class="promo-sub">All Testi Bisa Klik Gambar</p>
