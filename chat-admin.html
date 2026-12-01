@@ -7,12 +7,31 @@
 <style>
 body {
   margin: 0;
-  background: #000000;
-  color: #000000;
+  background: #00000000;
+  color: #00000000;
   font-family: 'Poppins', sans-serif;
   padding: 40px;
 }
+#bg-video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:blur(5px);
+  transform:scale(1.1);
+  z-index:-2;
+  pointer-events:none;
+}
 
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  z-index:-1;
+  pointer-events:none;
+}
 .promo-text {
   text-align: center;
   font-size: 18px;
@@ -22,7 +41,7 @@ body {
 }
 
 .promo-highlight {
-  color: #8e06b0; 
+  color: #D8D1FF; 
 }
 
 .promo-sub {
@@ -44,15 +63,50 @@ body {
 .admin-footer p {
   margin: 0;
 }
-.admin-row {
-  display: flex;
-  align-items: center;
-  background: linear-gradient(135deg, #37023d);
-  padding: 15px;
-  border-radius: 14px;
-  margin-bottom: 20px;
-  box-shadow: 0 4px 12px rgba(129, 3, 192, 0);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+.admin-row{
+  display:flex;
+  align-items:center;
+
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(25px) saturate(180%);
+  -webkit-backdrop-filter:blur(25px) saturate(180%);
+
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:20px;
+
+  padding:15px;
+  margin-bottom:20px;
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,.25),
+    inset 0 1px 1px rgba(255,255,255,.25);
+
+  position:relative;
+  overflow:hidden;
+
+  transition:all .35s ease;
+}
+
+.admin-row::before{
+  content:"";
+  position:absolute;
+  inset:0;
+
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,.18),
+    rgba(255,255,255,.04) 45%,
+    transparent 70%
+  );
+
+  pointer-events:none;
+}
+
+.admin-row:hover{
+  transform:translateY(-6px);
+  box-shadow:
+    0 12px 40px rgba(0,0,0,.35),
+    inset 0 1px 1px rgba(255,255,255,.35);
 }
 
 .admin-row:hover {
@@ -60,19 +114,26 @@ body {
   box-shadow: 0 10px 24px rgba(0,0,0,0.6);
 }
 
-.admin-row img {
-  width: 75px;
-  height: 75px;
-  border-radius: 50%; 
-  margin-right: 18px;
-  object-fit: cover;
-  border: 3px solid #00c8ff00;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+.admin-row img{
+  width:75px;
+  height:75px;
+  border-radius:50%;
+  margin-right:18px;
+  object-fit:cover;
+
+  border:2px solid rgba(255,255,255,.2);
+
+  transition:all .3s ease;
+}
+
+.admin-row:hover img{
+  transform:scale(1.08);
+  border-color:rgba(255,255,255,.4);
 }
 
 .admin-row:hover img {
   transform: scale(1.1);
-  border-color: #8e06b0; 
+  border-color: #88828a; 
 }
 
 .admin-info h3 {
@@ -81,19 +142,50 @@ body {
   color: #fff;
 }
 
-.ig-row {
-  display: flex;
-  align-items: center;
-  background: linear-gradient(135deg, #021b3d);
-  padding: 15px;
-  border-radius: 14px;
-  margin-bottom: 20px;
-  box-shadow: 0 4px 12px rgba(154, 3, 192, 0);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+.ig-row{
+  display:flex;
+  align-items:center;
+
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(25px) saturate(180%);
+  -webkit-backdrop-filter:blur(25px) saturate(180%);
+
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:20px;
+
+  padding:15px;
+  margin-bottom:20px;
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,.25),
+    inset 0 1px 1px rgba(255,255,255,.25);
+
+  position:relative;
+  overflow:hidden;
+
+  transition:all .35s ease;
 }
-.ig-row:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 24px rgba(0,0,0,0.6);
+
+.ig-row::before{
+  content:"";
+  position:absolute;
+  inset:0;
+
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,.18),
+    rgba(255,255,255,.04) 45%,
+    transparent 70%
+  );
+
+  pointer-events:none;
+}
+
+.ig-row:hover{
+  transform:translateY(-6px);
+  box-shadow:
+    0 12px 40px rgba(0,0,0,.35),
+    inset 0 1px 1px rgba(255,255,255,.35);
 }
 
 .ig-footer {
@@ -107,18 +199,21 @@ body {
 .ig-footer p {
   margin: 0;
 }
-.ig-row img {
-  width: 75px;
-  height: 75px;
-  border-radius: 50%; 
-  margin-right: 18px;
-  object-fit: cover;
-  border: 3px solid #00c8ff00;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+.ig-row img{
+  width:75px;
+  height:75px;
+  border-radius:50%;
+  margin-right:18px;
+  object-fit:cover;
+
+  border:2px solid rgba(255,255,255,.2);
+
+  transition:all .3s ease;
 }
-.ig-row:hover img {
-  transform: scale(1.1);
-  border-color: #0286ba; 
+
+.ig-row:hover img{
+  transform:scale(1.08);
+  border-color:rgba(255,255,255,.4);
 }
 
 .chat-btn {
@@ -131,11 +226,27 @@ body {
   transition: background 0.3s ease;
 }
 
-.chat-btn.wa { background: #8e06b0; }
-.chat-btn.wa:hover { background: #8e06b0; }
+.chat-btn.wa{
+  background:rgba(255,255,255,.1);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.15);
+  color:#fff;
+}
 
-.chat-btn.ig { background: #04a0dd; }
-.chat-btn.ig:hover { background: #04a0dd; }
+.chat-btn.wa:hover{
+  background:rgba(255,255,255,.18);
+}
+
+.chat-btn.ig{
+  background:rgba(255,255,255,.10);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.15);
+  color:#fff;
+}
+
+.chat-btn.ig:hover{
+  background:rgba(255,255,255,.18);
+}
 
 .ig-contact {
   text-align: center;
@@ -156,7 +267,7 @@ footer {
 
     width:calc(100% - 24px);
     max-width:460px;
-    height:78px;
+    height:63px;
 
     display:flex;
     justify-content:space-around;
@@ -205,7 +316,7 @@ footer {
 }
 
 .nav-item.active{
-    color:#8e06b0;
+  color:#ffffff;
 }
 
 .nav-item.active svg{
@@ -214,9 +325,11 @@ footer {
 </style>
 </head>
 <body>
-  
+    <video autoplay muted loop playsinline id="bg-video">
+    <source src="image/animasi.mp4" type="video/mp4">
+</video>
 <div class="promo-text">
-  CHAT ADMIN | <span class="promo-highlight">CYAN STORE</span><br>
+  CHAT ADMIN | <span class="promo-highlight">NOXVA</span><br>
   <p class="promo-sub">Jam Operasional: 06.00 - 00.00 WIB</p>
 </div>
 
